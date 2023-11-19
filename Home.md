@@ -5,4 +5,4 @@
 ![](Profile)
 ![Screenshot 2023-11-19 at 10 47 00 PM](https://github.com/tanishaverma/user-registration/assets/79139713/dd8a09a8-8e73-403e-b8dc-971f77c50f4b)
 ![](List)
-![Screenshot 2023-11-19 at 11 02 15 PM](https://github.com/tanishaverma/user-registration/assets/79139713/8727ae9b-7374-46d0-a4ca-512f2b65235c)
+![Screenshot 2023-11-19 at 11 02 15 PM](https://github.com/tanishaverma/user-registration/assets/79139713/3c1a6e07-a131-4626-8688-918e54e72321)
